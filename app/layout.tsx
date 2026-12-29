@@ -7,6 +7,7 @@ import { GoogleAnalytics } from '@next/third-parties/google';
 import Link from 'next/link';
 import Marquee from "react-fast-marquee";
 import NextTopLoader from "nextjs-toploader";
+import PublicChatbot from "../components/PublicChatbot";
 
 export const metadata: Metadata = {
   title: 'Jamia Madeenathunnoor',
@@ -33,6 +34,7 @@ export default function RootLayout({
         />
         <AntdRegistry>
           {children}
+          <PublicChatbot />
           </AntdRegistry>
       </body>
     </html>
