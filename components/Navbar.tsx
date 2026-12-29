@@ -115,7 +115,7 @@ export default function Navbar() {
     },
     {
       label: "Staff Panel",
-      href: "https://manager.jamiamadeenathunnoor.org/",
+      href: "https://jamiamadeenathunnoor.cloud/",
       type: "external",
     },
     { label: "Alumni", href: "/alumni", type: "link"},

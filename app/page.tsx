@@ -25,7 +25,7 @@ const Home = async () => {
   return (
     <div className="scroll-smooth">
       <AosInit />
-      <HomeMarquee />
+      {/* <HomeMarquee /> */}
       <Navbar />
       <div className="home">
         <Hero />

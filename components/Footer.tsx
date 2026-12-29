@@ -27,7 +27,7 @@ const Footer: React.FC = () => {
   const quickLinks: LinkItem[] = [
     { name: "Home", url: "/" },
     { name: "About", url: "/about" },
-    { name: "Staff Panel", url: "https://manager.jamiamadeenathunnoor.org/" },
+    { name: "Staff Panel", url: "https://jamiamadeenathunnoor.cloud/" },
     { name: "Student Portal", url: "https://jmnmanage.vercel.app/student/" },
     { name: "Contact us", url: "/contact" },
     { name: "Programmes", url: "/Programmes" },
