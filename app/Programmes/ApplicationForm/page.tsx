@@ -119,9 +119,9 @@ const ApplicationFormInner: React.FC = () => {
   };
 
   const GroupsLink: Record<string, string> = {
-    "8": "https://chat.whatsapp.com/Klnngas45Eo7WvgHWnYNaQ?mode=hqrt3",
-    "11": "https://chat.whatsapp.com/G3lmynofCpJ4IftJfqvn8T?mode=hqrt3",
-    "Degree": "https://chat.whatsapp.com/E4McCeAxIkRDQNpWqsIptS",
+    "8": "https://chat.whatsapp.com/FwdSxzIDAQe8GchU0HL3ce?s=sw&p=i&iam=2",
+    "11": "https://chat.whatsapp.com/IAX2TBKp2Op6mx5HnoBvkd?s=sw&p=i&iam=2",
+    "Degree": "https://chat.whatsapp.com/IGO2hPF5oEtCMzeP0vf1Qp?s=sw&p=i&iam=2",
     "Rabbani": "https://chat.whatsapp.com/FYPIm8g3qISHod4FBarYSp",
   };
 
